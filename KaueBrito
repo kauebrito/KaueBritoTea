@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informações sobre Kauê Brito</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f0f8ff;
+            color: #333;
+            line-height: 1.6;
+            padding-bottom: 20px;
+        }
+        
+        .banner {
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(90deg, #5b9bd5, #4472c4);
+            position: relative;
+            margin-bottom: 15px;
+        }
+        
+        .banner::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255,255,255,0.3) 1px, transparent 1px),
+                radial-gradient(circle at 20% 30%, rgba(255,255,255,0.3) 1px, transparent 1px),
+                radial-gradient(circle at 30% 40%, rgba(255,255,255,0.3) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        
+        .profile-container {
+            text-align: center;
+            padding: 0 15px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #5b9bd5;
+            margin: 0 auto 15px;
+            display: block;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            font-size: 24px;
+            color: #2e6099;
+            margin-bottom: 5px;
+        }
+        
+        .subtitle {
+            font-size: 17px;
+            color: #5b9bd5;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .pdf-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #e74c3c;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin: 0 auto 25px;
+            font-size: 15px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+            transition: all 0.3s ease;
+        }
+        
+        .pdf-link:hover {
+            background-color: #c0392b;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+        }
+        
+        .pdf-link img {
+            width: 18px;
+            margin-right: 10px;
+        }
+        
+        .info-title {
+            font-size: 18px;
+            color: #2e6099;
+            text-align: center;
+            margin: 20px 0 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #5b9bd5;
+            font-weight: 600;
+        }
+        
+        .info-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            font-size: 15px;
+            padding-bottom: 6px;
+            border-bottom: 1px dashed #e0e0e0;
+        }
+        
+        .info-row:last-child {
+            border-bottom: none;
+        }
+        
+        .info-label {
+            font-weight: bold;
+            color: #555;
+            flex: 1;
+        }
+        
+        .info-value {
+            color: #333;
+            text-align: right;
+            flex: 1;
+        }
+        
+        .contact-title {
+            font-size: 16px;
+            color: #2e6099;
+            text-align: center;
+            margin: 15px 0;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner"></div>
+    
+    <div class="profile-container">
+        <!-- Substitua por foto-kaue.jpg quando tiver a imagem -->
+        <img src="foto-kaue.jpg" alt="Foto do Kauê" class="profile-pic">
+        <h1>Kauê Brito de Oliveira</h1>
+        <div class="subtitle">Autismo Grau de Suporte Nível 1</div>
+        
+        <a href="https://drive.google.com/drive/folders/1KAFm2_KUAIx-PWNXuyUgQzJGgXASu8zi" target="_blank" class="pdf-link">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTQyNCA0MDBoLTQ4VjE0NGMwLTEzLjI1LTEwLjc1LTI0LTI0LTI0SDE2MGMtMTMuMjUgMC0yNCAxMC43NS0yNCAyNHYzMjBINjhWMTQ0YzAtMzkuNyAzMi4jLTcyIDcyLTcyaDE5MmMzOS43IDAgNzIgMzIuMyA3MiA3MnYyNTZ6bS0yNDAtMjRjMTMuMjUgMCAyNC0xMC43NSAyNC0yNHMtMTAuNzUtMjQtMjQtMjQtMjQgMTAuNzUtMjQgMjQgMTAuNzUgMjQgMjQgMjR6bTY0IDBjMTMuMjUgMCAyNC0xMC43NSAyNC0yNHMtMTAuNzUtMjQtMjQtMjQtMjQgMTAuNzUtMjQgMjQgMTAuNzUgMjQgMjQgMjR6bS04MCA0MGMwLTEzLjI1LTEwLjc1LTI0LTI0LTI0cy0yNCAxMC43NS0yNCAyNCAxMC43NSAyNCAyNCAyNCAyNC0xMC43NSAyNC0yNHoiLz48L3N2Zz4=" alt="PDF">
+            Diagnóstico
+        </a>
+        
+        <div class="info-title">Informações sobre Kauê:</div>
+        
+        <div class="info-container">
+            <div class="info-row">
+                <span class="info-label">Nome completo:</span>
+                <span class="info-value">Kauê Brito de Oliveira</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Idade:</span>
+                <span class="info-value">8 anos</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Nome do pai:</span>
+                <span class="info-value">Cicero Brito da Silva</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Nome da mãe:</span>
+                <span class="info-value">Mariana Oliveira de Brito</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Tipo sanguíneo:</span>
+                <span class="info-value">A+</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Tipo de autismo:</span>
+                <span class="info-value">TEA Nível 1</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Classificação I:</span>
+                <span class="info-value">CID 10: F84.0</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Classificação II:</span>
+                <span class="info-value">CID 11: 6A02.0</span>
+            </div>
+            
+            <div class="contact-title">Números para contato:</div>
+            
+            <div class="info-row">
+                <span class="info-label">Responsável (pai):</span>
+                <span class="info-value">(83) 98766-6208</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Responsável (mãe):</span>
+                <span class="info-value">(83) 98864-5631</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Outros contatos (Irmão):</span>
+                <span class="info-value">(83) 98642-6247</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Outros contatos (Tia):</span>
+                <span class="info-value">(83) 99643-5525</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
